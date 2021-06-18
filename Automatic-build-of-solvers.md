@@ -10,9 +10,9 @@ https://registrationcenter-download.intel.com/akdlm/irc_nas/17768/w_BaseKit_p_20
 ### oneAPI HPC Toolkit w_HPCKit_p_2021.2.0.2901_offline.exe (1.2 GB)
 https://registrationcenter-download.intel.com/akdlm/irc_nas/17762/w_HPCKit_p_2021.2.0.2901_offline.exe
 
-I think the only requirements for Windows are Visual Studio 2017/2019 and Windows 10.  I also installed the
-Linux version in an Ubuntu 20.04 virtual machine using apt.  CMake support is spotty but, other than that it all
+I think the only requirements for Windows are [Visual Studio 2017/2019](https://visualstudio.microsoft.com/vs/) and Windows 10.  I also installed the
+Linux version in an Ubuntu 20.04 virtual machine using apt.  [CMake](https://cmake.org/download/) support is spotty but, other than that it all
 seems to work so far.
 
-P.S. The Fortran compilers are included in the HPC Toolkit but requires the Base Toolkit to be installed.
+P.S. The Fortran compilers are included in the HPC Toolkit but it requires the Base Toolkit to be installed.
 
