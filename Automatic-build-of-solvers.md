@@ -16,6 +16,6 @@ seems to work so far.
 
 P.S. The Fortran compilers are included in the HPC Toolkit but it requires the Base Toolkit to be installed.
 
-P.P.S I had to select the 'Custom Installation' option unselect the 'Intel oneAPI DPC++/C++ Compiler' in order to install the basekit on my machine.  It has something to do with the video card.
+P.P.S I had to select the 'Custom Installation' option and unselect the 'Intel oneAPI DPC++/C++ Compiler' in order to install the basekit on my machine.  It has something to do with the video card.
 
 
