@@ -1,5 +1,6 @@
 ### Create a github account and create a new repository
-Create an account on github email us a notification of your user name.  We'll add you to the i-RIC organizational group and send you an invite to join.
+***
+Create an account on github and email us a notification of your user name.  We'll add you to the i-RIC organizational group and send you an invite to join.
 
 @todo describe setting up git to use ssh to authenticate
 
@@ -8,6 +9,7 @@ Once you've been added to the i-RIC group create a new repository starting with 
 and press 'Create repository'
 
 ### Checkout the repository
+***
 Start 'Git Bash' and use the following commands to clone the repository
 
     $ mkdir -p source/repos
