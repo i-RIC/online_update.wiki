@@ -8,6 +8,7 @@ Once you've been added to the i-RIC group create a new repository starting with 
 <PASTE img>
 and press 'Create repository'
 
+***
 ### Checkout the repository
 ***
 Start 'Git Bash' and use the following commands to clone the repository
