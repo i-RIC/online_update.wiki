@@ -1,8 +1,25 @@
-### Create a github account and create a new repository
+# iRIC automatic solver build tutorial
+
+## Create a github account and create a new repository
 ***
 Create an account on github and email us a notification of your user name.  We'll add you to the i-RIC organizational group and send you an invite to join.
 
+  [https://github.com/](https://github.com/)
+
+***
+## Download and decompress the latest iricsdk-x.x.x.zip from https://github.com/i-RIC/iriclib/releases/latest (currently iricsdk-0.2.9.zip)
+***
+Open a command prompt window
+
+    > c:
+    > cd \
+    > mkdir iricdev\lib
+    > curl -LO https://github.com/i-RIC/iriclib/releases/download/v0.2.9/iricsdk-0.2.9.zip
+    $ 7z x iricsdk-0.2.9.zip
+
+***
 @todo describe setting up git to use ssh to authenticate
+***
 
 Once you've been added to the i-RIC group create a new repository starting with the word solver (ie solver.tutorial)
 
@@ -11,7 +28,7 @@ Once you've been added to the i-RIC group create a new repository starting with 
 and press 'Create repository'
 
 ***
-### Checkout the repository
+## Checkout the repository
 ***
 Start 'Git Bash' and use the following commands to clone the repository
 
