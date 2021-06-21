@@ -1,7 +1,5 @@
-i-RIC automatic solver build tutorial
-
-Create an account on github and send us notification of your user name.
-We'll add you to the i-RIC organizational group and send you an invite to join.
+### Create a github account
+Create an account on github email us a notification of your user name.  We'll add you to the i-RIC organizational group and send you an invite to join.
 
 @todo describe setting up git to use ssh to authenticate
 
@@ -9,14 +7,15 @@ Once you've been added to the i-RIC group create a new repository starting with 
 <PASTE img>
 and press 'Create repository'
 
-Checkout the repository
-  Start 'Git Bash' and use the following commands to clone the repository
+### Checkout the repository
+Start 'Git Bash' and use the following commands to clone the repository
+
     $ mkdir -p source/repos
     $ cd source/repos
     $ git clone git@github.com:i-RIC/solver.tutorial.git
     $ cd solver.tutorial
 
-Copy source files and definition.xml files into the c:\Users\\%USERNAME%\source\repos\solver.tutorial (~/source/repos/solver.tutorial)
+Copy source files and definition.xml file into the `c:\Users\%USERNAME%\source\repos\solver.tutorial` (`~/source/repos/solver.tutorial`)
 
     $ git add .
     $ git status
@@ -41,7 +40,7 @@ Copy source files and definition.xml files into the c:\Users\\%USERNAME%\source\
      create mode 100644 source/write_cgns_cell.f90
      create mode 100644 source/zeta_bcs.f90
 
-From the https://github.com/i-RIC/solver-template repository add CMakeLists.txt and .github/workflows/build.yml into your repository
+From the [solver-template](https://github.com/i-RIC/solver-template) repository add `CMakeLists.txt` and `.github/workflows/build.yml` into your repository
 @todo (branch: add-solver-template)
 
     $ curl -LO https://raw.githubusercontent.com/i-RIC/solver-template/main/CMakeLists.txt
