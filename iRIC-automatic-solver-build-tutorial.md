@@ -34,7 +34,7 @@ Once you've been added to the i-RIC group create a new repository starting with 
 and press 'Create repository'
 
 ***
-## Checkout the repository
+## Checkout (clone) the repository
 ***
 Start 'Git Bash' and use the following commands to clone the repository
 
@@ -43,7 +43,12 @@ Start 'Git Bash' and use the following commands to clone the repository
     $ git clone git@github.com:i-RIC/solver.tutorial.git
     $ cd solver.tutorial
 
-Copy source files and definition.xml file into the `c:\Users\%USERNAME%\source\repos\solver.tutorial` (`~/source/repos/solver.tutorial`)
+
+***
+## Add source files and definition.xml to repository
+***
+
+Copy source files and definition.xml file into the `c:\Users\%USERNAME%\source\repos\solver.tutorial` (`~/source/repos/solver.tutorial`) directory.  Then use git to add and commit them.
 
     $ git add .
     $ git status
@@ -68,6 +73,10 @@ Copy source files and definition.xml file into the `c:\Users\%USERNAME%\source\r
      create mode 100644 source/write_cgns_cell.f90
      create mode 100644 source/zeta_bcs.f90
 
+***
+## Add files from [solver-template](https://github.com/i-RIC/solver-template) repository
+***
+
 From the [solver-template](https://github.com/i-RIC/solver-template) repository add `CMakeLists.txt` and `.github/workflows/build.yml` into your repository
 @todo (branch: add-solver-template)
 
@@ -80,10 +89,14 @@ From the [solver-template](https://github.com/i-RIC/solver-template) repository 
     $ git add .github CMakeLists.txt
     $ git commit -m"added solver-template files"
 
+***
+## Update CMakeLists.txt
+***
+
 Modify CMakeLists.txt file for the solver
 Replace all occurrences of <BASENAME> with the basename of the executable you want to create (ie Example will create Example.exe).
 
-    $ <make replacements> @todo code -n CMakeLists.txt
+    $ code -n CMakeLists.txt
     $ git diff
     warning: LF will be replaced by CRLF in CMakeLists.txt.
     The file will have its original line endings in your working directory
@@ -124,6 +137,10 @@ Replace all occurrences of <BASENAME> with the basename of the executable you wa
     $ git add CMakeLists.txt
     $ git commit -am"replaced <BASENAME> with Example"  @todo note -am usage
 
+***
+## Enable OpenMP if needed
+***
+
 Turn on OpenMP if the solver requires it (the tutorial example (SToRM) doesn't need it but is added for completeness)
   change the line:
     option(IRIC_SOLVER_USE_OPENMP "Solver requires OpenMP" OFF)
@@ -134,7 +151,10 @@ Turn on OpenMP if the solver requires it (the tutorial example (SToRM) doesn't n
     $ @todo git checkout -b "enabled-openmp"
     $ git commit -am"enabled openmp"
 
-Add source files to CMakeLists.txt
+***
+## Add source files to CMakeLists.txt
+***
+
 Replace <ADD SOURCE FILES HERE> with all of your source files including header files (if necessary)
 The paths are relative to the CMakeLists.txt file
 @todo (branch: added-source)
@@ -144,16 +164,21 @@ The paths are relative to the CMakeLists.txt file
     $ git commit -am"added source files to CMakeLists.txt"
     # @todo again, you can ignore warnings about LF and CRLF
 
+***
+## Update location of definition.xml in CMakeLists.txt file.
+***
 
-Update location of definition.xml in CMakeLists.txt file.
 Replace <LOCATION OF definition.xml> with the relative path to your definition.xml
 @todo (branch: added-source)
 
     $ @todo git checkout -b set-definition_xml-location
-    $ @todo code -n CMakeLists.txt
+    $ code -n CMakeLists.txt
     $ git commit -am"set definition.xml location"
 
-Test build using cmake
+***
+## Test cmake configure
+***
+
 Download the latest version of cmake if you don't already have it (at least version 3.12)
 Open a new 'Command Prompt' window
 
@@ -177,6 +202,10 @@ Open a new 'Command Prompt' window
     -- Configuring done
     -- Generating done
     -- Build files have been written to: C:/Users/charlton/source/repos/solver.tutorial/_build
+
+***
+## Build the solver
+***
 
 At this point you can either open the project within Visual Studio
 
@@ -220,8 +249,12 @@ Or build from the command line
     > cmake --build . --config RelWithDebInfo --target install
 
 
+***
+## Setup package directory
+***
+
 Go back to the 'Git Bash' command line window and edit .github\workflows\build.yml
-(using storm for this example)
+(this tutorial uses storm)
 @todo (branch: set-package-directory)
 
     $ code -n .github/workflows/build.yml
@@ -253,6 +286,10 @@ Go back to the 'Git Bash' command line window and edit .github\workflows\build.y
     online_update\dev_src\packages\solver.utt\data
     online_update\dev_src\packages\solver.vel_estimate\data
 
-@TODO Describe Personal Access Tokens
+## @TODO Describe Personal Access Tokens
 
-Finally push to github to run the github actions
+***
+## Push to github and verify the actions tab
+***
+
+    $ git push
