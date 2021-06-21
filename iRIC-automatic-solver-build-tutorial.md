@@ -20,7 +20,7 @@ Open a command prompt window and execute the following commands:
     > 7z x iricsdk-0.2.9.zip
 
 ***
-## @todo describe setting up git to use ssh to authenticate
+## @todo Add link to describe setting up git to use ssh to authenticate
 ***
 
 ***
