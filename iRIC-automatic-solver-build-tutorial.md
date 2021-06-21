@@ -5,7 +5,9 @@ Create an account on github and email us a notification of your user name.  We'l
 @todo describe setting up git to use ssh to authenticate
 
 Once you've been added to the i-RIC group create a new repository starting with the word solver (ie solver.tutorial)
+
 [[images/new_repo.png]]
+
 and press 'Create repository'
 
 ***
