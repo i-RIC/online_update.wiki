@@ -12,10 +12,10 @@ In the same CMakeLists.txt file replace <ADD SOURCE FILES HERE> with a list of t
 
 Test the cmake build
 
-     > cd storm
+     > cd solver.storm
      > mkdir _build
      > cd _build
-     > cmake -DCMAKE_PREFIX_PATH=c:/iricdev/lib/install/iricdev-0.2.9 -DCMAKE_INSTALL_PREFIX=INSTALL ..
+     > cmake -DCMAKE_PREFIX_PATH=c:/iricdev/lib/install/iriclib-0.2.9/lib/cmake/iriclib -DCMAKE_INSTALL_PREFIX=INSTALL ..
      > cmake --build . --config RelWithDebInfo
      > cmake --build . --config RelWithDebInfo --target install
 
