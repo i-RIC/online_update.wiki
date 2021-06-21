@@ -7,18 +7,24 @@ Create an account on github and email us a notification of your user name.  We'l
   [https://github.com/](https://github.com/)
 
 ***
-## Download and decompress the latest iricsdk-x.x.x.zip from https://github.com/i-RIC/iriclib/releases/latest (currently iricsdk-0.2.9.zip)
+## Download and install the latest [iricsdk](https://github.com/i-RIC/iriclib/releases/latest) (currently iricsdk-0.2.9.zip)
 ***
-Open a command prompt window
+
+
+Open a command prompt window and execute the following commands:
 
     > c:
     > cd \
     > mkdir iricdev\lib
     > curl -LO https://github.com/i-RIC/iriclib/releases/download/v0.2.9/iricsdk-0.2.9.zip
-    $ 7z x iricsdk-0.2.9.zip
+    > 7z x iricsdk-0.2.9.zip
 
 ***
-@todo describe setting up git to use ssh to authenticate
+## @todo describe setting up git to use ssh to authenticate
+***
+
+***
+## Create a new repository for the solver
 ***
 
 Once you've been added to the i-RIC group create a new repository starting with the word solver (ie solver.tutorial)
