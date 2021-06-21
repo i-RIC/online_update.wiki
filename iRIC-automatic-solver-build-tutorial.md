@@ -253,7 +253,7 @@ Or build from the command line
 ## Setup package directory
 ***
 
-Go back to the 'Git Bash' command line window and edit .github\workflows\build.yml
+Go back to the 'Git Bash' window and edit .github\workflows\build.yml
 (this tutorial uses storm)
 @todo (branch: set-package-directory)
 
@@ -286,10 +286,19 @@ Go back to the 'Git Bash' command line window and edit .github\workflows\build.y
     online_update\dev_src\packages\solver.utt\data
     online_update\dev_src\packages\solver.vel_estimate\data
 
-## @TODO Describe Personal Access Tokens
+***
+## Create a Personal Access Token (for authentication)
+***
+@TODO 
+
+***
+## Add Personal Access Token to build.yml
+***
+@TODO
 
 ***
 ## Push to github and verify the actions tab
 ***
-
     $ git push
+
+Sample run: [https://github.com/i-RIC/solver.tutorial/runs/2879790345](https://github.com/i-RIC/solver.tutorial/runs/2879790345?check_suite_focus=true)
