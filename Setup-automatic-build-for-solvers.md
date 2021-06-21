@@ -2,7 +2,7 @@ Download latest iricsdk-x.x.x.zip from https://github.com/i-RIC/iriclib/releases
 
 Create directory c:\iricdev\lib and extract iricsdk-x.x.x.zip into it
 
-Add CMakeLists.txt from XXXX to the top of the solver project
+Add [CMakeLists.txt](https://github.com/scharlton2/solver/blob/main/CMakeLists.txt) from https://github.com/scharlton2/solver to the top of the solver project
 
 In the CMakeLists.txt replace all occurrences of <BASENAME> with the basename of the executable you want to create (ie SToRM will create SToRM.exe).
 
