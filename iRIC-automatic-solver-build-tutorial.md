@@ -1,4 +1,4 @@
-### Create a github account
+### Create a github account and create a new repository
 Create an account on github email us a notification of your user name.  We'll add you to the i-RIC organizational group and send you an invite to join.
 
 @todo describe setting up git to use ssh to authenticate
