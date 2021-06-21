@@ -7,15 +7,15 @@ Create an account on github and email us a notification of your user name.  We'l
   [https://github.com/](https://github.com/)
 
 ***
-## Download and install the latest [iricsdk](https://github.com/i-RIC/iriclib/releases/latest) (currently iricsdk-0.2.9.zip)
+## Create directory c:\iricdev\lib and extract iricsdk-x.x.x.zip into it  
 ***
-
-
+Download the latest [iricsdk](https://github.com/i-RIC/iriclib/releases/latest) (currently iricsdk-0.2.9.zip)
 Open a command prompt window and execute the following commands:
 
     > c:
     > cd \
     > mkdir iricdev\lib
+    > cd iricdev\lib
     > curl -LO https://github.com/i-RIC/iriclib/releases/download/v0.2.9/iricsdk-0.2.9.zip
     > 7z x iricsdk-0.2.9.zip
 
