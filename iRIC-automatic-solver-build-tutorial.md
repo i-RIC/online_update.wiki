@@ -1,14 +1,14 @@
 # iRIC automatic solver build tutorial
 
 ## Create a github account and create a new repository
-***
+
 Create an account on github and email us a notification of your user name.  We'll add you to the i-RIC organizational group and send you an invite to join.
 
   [https://github.com/](https://github.com/)
 
-***
+
 ## Create directory c:\iricdev\lib and extract iricsdk-x.x.x.zip into it  
-***
+
 Download the latest [iricsdk](https://github.com/i-RIC/iriclib/releases/latest) (currently iricsdk-0.2.9.zip)
 Open a command prompt window and execute the following commands:
 
@@ -19,13 +19,12 @@ Open a command prompt window and execute the following commands:
     > curl -LO https://github.com/i-RIC/iriclib/releases/download/v0.2.9/iricsdk-0.2.9.zip
     > 7z x iricsdk-0.2.9.zip
 
-***
-## @todo Add link to describe setting up git to use ssh to authenticate
-***
+## Setup ssh key to authenticate
 
-***
+
+[Adding a new SSH key to your GitHub account](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+
 ## Create a new repository for the solver
-***
 
 Once you've been added to the i-RIC group create a new repository starting with the word solver (ie solver.tutorial)
 
@@ -33,9 +32,9 @@ Once you've been added to the i-RIC group create a new repository starting with 
 
 and press 'Create repository'
 
-***
+
 ## Checkout (clone) the repository
-***
+
 Start 'Git Bash' and use the following commands to clone the repository
 
     $ mkdir -p source/repos
@@ -44,9 +43,9 @@ Start 'Git Bash' and use the following commands to clone the repository
     $ cd solver.tutorial
 
 
-***
+
 ## Add source files and definition.xml to repository
-***
+
 
 Copy source files and definition.xml file into the `c:\Users\%USERNAME%\source\repos\solver.tutorial` (`~/source/repos/solver.tutorial`) directory.  Then use git to add and commit them.
 
@@ -73,9 +72,9 @@ Copy source files and definition.xml file into the `c:\Users\%USERNAME%\source\r
      create mode 100644 source/write_cgns_cell.f90
      create mode 100644 source/zeta_bcs.f90
 
-***
+
 ## Add files from [solver-template](https://github.com/i-RIC/solver-template) repository
-***
+
 
 From the [solver-template](https://github.com/i-RIC/solver-template) repository add `CMakeLists.txt` and `.github/workflows/build.yml` into your repository
 @todo (branch: add-solver-template)
@@ -89,9 +88,9 @@ From the [solver-template](https://github.com/i-RIC/solver-template) repository 
     $ git add .github CMakeLists.txt
     $ git commit -m"added solver-template files"
 
-***
+
 ## Update CMakeLists.txt
-***
+
 
 Modify CMakeLists.txt file for the solver
 Replace all occurrences of <BASENAME> with the basename of the executable you want to create (ie Example will create Example.exe).
@@ -137,9 +136,9 @@ Replace all occurrences of <BASENAME> with the basename of the executable you wa
     $ git add CMakeLists.txt
     $ git commit -am"replaced <BASENAME> with Example"  @todo note -am usage
 
-***
+
 ## Enable OpenMP if needed
-***
+
 
 Turn on OpenMP if the solver requires it (the tutorial example (SToRM) doesn't need it but is added for completeness)
   change the line:
@@ -151,9 +150,9 @@ Turn on OpenMP if the solver requires it (the tutorial example (SToRM) doesn't n
     $ @todo git checkout -b "enabled-openmp"
     $ git commit -am"enabled openmp"
 
-***
+
 ## Add source files to CMakeLists.txt
-***
+
 
 Replace <ADD SOURCE FILES HERE> with all of your source files including header files (if necessary)
 The paths are relative to the CMakeLists.txt file
@@ -164,9 +163,9 @@ The paths are relative to the CMakeLists.txt file
     $ git commit -am"added source files to CMakeLists.txt"
     # @todo again, you can ignore warnings about LF and CRLF
 
-***
+
 ## Update location of definition.xml in CMakeLists.txt file.
-***
+
 
 Replace <LOCATION OF definition.xml> with the relative path to your definition.xml
 @todo (branch: added-source)
@@ -175,9 +174,9 @@ Replace <LOCATION OF definition.xml> with the relative path to your definition.x
     $ code -n CMakeLists.txt
     $ git commit -am"set definition.xml location"
 
-***
+
 ## Test cmake configure
-***
+
 
 Download the latest version of cmake if you don't already have it (at least version 3.12)
 Open a new 'Command Prompt' window
@@ -203,9 +202,9 @@ Open a new 'Command Prompt' window
     -- Generating done
     -- Build files have been written to: C:/Users/charlton/source/repos/solver.tutorial/_build
 
-***
+
 ## Build the solver
-***
+
 
 At this point you can either open the project within Visual Studio
 
@@ -249,9 +248,9 @@ Or build from the command line
     > cmake --build . --config RelWithDebInfo --target install
 
 
-***
+
 ## Setup package directory
-***
+
 
 Go back to the 'Git Bash' window and edit .github\workflows\build.yml
 (this tutorial uses storm)
@@ -286,19 +285,19 @@ Go back to the 'Git Bash' window and edit .github\workflows\build.yml
     online_update\dev_src\packages\solver.utt\data
     online_update\dev_src\packages\solver.vel_estimate\data
 
-***
+
 ## Create a Personal Access Token (for authentication)
-***
+
 @TODO 
 
-***
+
 ## Add Personal Access Token to build.yml
-***
+
 @TODO
 
-***
+
 ## Push to github and verify the actions tab
-***
+
     $ git push
 
 Sample run: [https://github.com/i-RIC/solver.tutorial/runs/2879790345](https://github.com/i-RIC/solver.tutorial/runs/2879790345?check_suite_focus=true)
