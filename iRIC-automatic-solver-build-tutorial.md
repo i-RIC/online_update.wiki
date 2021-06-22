@@ -28,7 +28,7 @@ Open a command prompt window and execute the following commands:
 
 Once you've been added to the i-RIC group create a new repository starting with the word solver (ie solver.tutorial)
 
-[[images/new_repo.png]]
+images/new_repo.png
 
 and press 'Create repository'
 
@@ -293,7 +293,7 @@ In order to commit changes using github actions, a personal access token is requ
 https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token
 
 For the 'Select scopes' select 'repo':
-[[images/new_personal_access_token2.png]]
+[[images/new_personal_access_token_800_700.png]]
 
 
 ## Add Personal Access Token to build.yml
