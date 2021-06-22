@@ -18,4 +18,8 @@ P.S. The Fortran compilers are included in the HPC Toolkit but it requires the B
 
 P.P.S I had to select the 'Custom Installation' option and unselect the 'Intel oneAPI DPC++/C++ Compiler' in order to install the basekit on my machine.  It has something to do with the video card.
 
+### Fortran runtime
+https://registrationcenter-download.intel.com/akdlm/irc_nas/17761/w_ifort_runtime_p_2021.2.0.616.exe
+
+
 
