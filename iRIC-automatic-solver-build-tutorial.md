@@ -218,7 +218,7 @@ At this point you can either open the project within Visual Studio
     2>Compiling with Intel® Fortran Compiler Classic 2021.2.0 [Intel(R) 64]...
     2>sortEdges.f90
     2>in_array2.f90
-    [..]
+    [...]
     2>Example.dir\Debug\Example.exe.embed.manifest.res
     2>LINK : C:\Users\charlton\source\repos\solver.tutorial\_build\Debug\Example.exe not found or not built by the last incremental link; performing full link
     2>Embedding manifest...
