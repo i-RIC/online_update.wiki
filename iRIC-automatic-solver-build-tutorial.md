@@ -293,7 +293,7 @@ In order to commit changes using github actions, a personal access token is requ
 https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token
 
 For the 'Select scopes' select 'repo':
-[[images/new_personal_access_token.png]]
+[[images/new_personal_access_token2.png]]
 
 
 ## Add Personal Access Token to build.yml
