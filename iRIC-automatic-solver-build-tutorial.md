@@ -300,6 +300,8 @@ For the 'Select scopes' select 'repo':
 
 @TODO
 
+[[images/new_personal_access_token_800_700.png]]
+
 
 ## Push to github and verify the actions tab
 
